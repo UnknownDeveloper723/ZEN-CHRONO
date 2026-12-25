@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_alarms_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/widget_background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ALARMS &amp; SCHEDULE"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12"
+            android:textColor="#FBBF24" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/btn_widget_add_alarm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:background="@drawable/widget_alarm_bg"
+            android:text="+ Add Alarm"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:textColor="#FDE68A" />
+    </LinearLayout>
+
+    <!-- Next Alarm Banner -->
+    <LinearLayout
+        android:id="@+id/card_next_alarm"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/widget_button_bg">
+
+        <TextView
+            android:id="@+id/widget_alarm_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⏰ 07:00 AM"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#F8FAFC" />
+
+        <TextView
+            android:id="@+id/widget_alarm_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Morning Awakening (Daily)"
+            android:textSize="10sp"
+            android:textColor="#CBD5E1"
+            android:maxLines="1"
+            android:ellipsize="end" />
+    </LinearLayout>
+
+    <!-- Next Work / Calendar Schedule -->
+    <LinearLayout
+        android:id="@+id/card_next_task"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp"
+        android:background="@drawable/widget_pill_bg">
+
+        <TextView
+            android:id="@+id/widget_task_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎯 10:00 AM"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#818CF8" />
+
+        <TextView
+            android:id="@+id/widget_task_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Deep Focus &amp; Coding Sprint"
+            android:textSize="10sp"
+            android:textColor="#94A3B8"
+            android:maxLines="1"
+            android:ellipsize="end" />
+    </LinearLayout>
+</LinearLayout>
